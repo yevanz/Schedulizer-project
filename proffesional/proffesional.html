@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedulyzer - Professional Registration</title>
+    <link rel="stylesheet" href="proffesional.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Schedulyzer</h2>
+        <h3>Select Your Category</h3>
+        <button onclick="selectCategory('student')">Student</button>
+        <button onclick="selectCategory('professional')">Professional</button>
+        
+        <div id="professionalForm" class="hidden">
+            <h3>Professional Registration</h3>
+            <label>Full Name:</label>
+            <input type="text" id="fullName" required>
+            
+            <label>Job Title:</label>
+            <input type="text" id="jobTitle" required>
+            
+            <label>Company:</label>
+            <input type="text" id="company" required>
+            
+            <h3>Work Activities</h3>
+            <label>Activity Name:</label>
+            <input type="text" id="activityName" required>
+            
+            <label>Category:</label>
+            <select id="activityCategory">
+                <option value="Meetings">Meetings</option>
+                <option value="Projects">Projects</option>
+                <option value="Research">Research</option>
+            </select>
+            
+            <label>Daily Time (hours):</label>
+            <input type="number" id="dailyTime" min="1" required>
+            
+            <label>Frequency:</label>
+            <select id="frequency">
+                <option value="Daily">Daily</option>
+                <option value="Weekly">Weekly</option>
+                <option value="Monthly">Monthly</option>
+            </select>
+            
+            <button onclick="addActivity()">Add Activity</button>
+            
+            <h3>Scheduled Work Activities</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Activity</th>
+                        <th>Category</th>
+                        <th>Time (hours)</th>
+                        <th>Frequency</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="activityTable"></tbody>
+            </table>
+            
+            <button onclick="submitRegistration()">Submit Registration</button>
+        </div>
+    </div>
+    
+    <script src="proffesional.js"></script>
+</body>
+</html>

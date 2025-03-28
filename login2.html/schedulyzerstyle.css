@@ -1,0 +1,134 @@
+/* style.css */
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url("img.png") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: #333;
+}
+
+/* Main Container Styling */
+.container {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    width: 100%;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #555;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Button Styling */
+button {
+    background: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #45a049;
+    transform: translateY(-2px);
+}
+
+/* Unit and Activity Containers */
+.unit-container, .activity-container {
+    margin-bottom: 20px;
+}
+
+/* Message Box Styling */
+#message {
+    white-space: pre-wrap;
+    background: #e7f5e7;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+    color: #2d6a2d;
+}
+
+/* Activity Table Styling */
+#studentActivitiesTable, #professionalActivitiesTable {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#studentActivitiesTable th, #studentActivitiesTable td,
+#professionalActivitiesTable th, #professionalActivitiesTable td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+#studentActivitiesTable th, #professionalActivitiesTable th {
+    background: #f4f4f9;
+    color: #333;
+}
+
+/* Footer Styling */
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px;
+    }
+
+    input, select, button {
+        font-size: 14px;
+    }
+
+    #studentActivitiesTable th, #studentActivitiesTable td,
+    #professionalActivitiesTable th, #professionalActivitiesTable td {
+        padding: 8px;
+    }
+}
+
+/* Smooth Form Transitions */
+#studentForm, #professionalForm {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
