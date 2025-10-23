@@ -1,0 +1,30 @@
+{
+    "type": "student",
+    "title": "Student",
+    "courseType": "",
+    "startYear": "",
+    "endYear": "",
+    "units": [
+        {
+            "name": "",
+            "time": ""
+        }
+    ],
+    "activities": [],
+    "0": {
+        "id": "67f3b6cb3cdba",
+        "timestamp": "2025-04-07 11:28:11",
+        "type": "student",
+        "title": "Student",
+        "courseType": "Bachelor of science Information Technology",
+        "startYear": "2024",
+        "endYear": "2028",
+        "units": [
+            {
+                "name": "Integrated thinking ",
+                "time": "3"
+            }
+        ],
+        "activities": []
+    }
+}

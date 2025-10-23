@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedulizer Dashboard</title>
+    <link rel="stylesheet" href="display.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Your Profile</h1>
+        <div class="profile">
+            <!-- Profile Picture -->
+            <img id="profile-pic" src="uploads/default.jpg" alt="Profile Picture" onerror="this.onerror=null; this.src='uploads/default_fallback.jpg';">
+            
+            <!-- File upload input and button -->
+            <input type="file" id="upload-photo" accept="image/*">
+            <button onclick="uploadPhoto()">Upload</button>
+            
+            <!-- User details -->
+            <p><strong>Name:</strong> <span id="user-name"></span></p>
+            <p><strong>Email:</strong> <span id="user-email"></span></p>
+        </div>
+
+        <h1>Your Schedule</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Name</th>
+                    <th>Date</th>
+                    <th>Time</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="schedule-table">
+                <!-- Data will be inserted here dynamically -->
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Link to the external JavaScript file -->
+    <script src="display.js"></script>
+</body>
+</html>

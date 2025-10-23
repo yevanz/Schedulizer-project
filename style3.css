@@ -1,0 +1,112 @@
+/* General Styles */
+body {
+    font-family:'Copperplate Gothic Medium', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    background-image: url("image2.jpeg");
+    color: #333;
+}
+
+/* Header Section */
+header {
+    background: linear-gradient(to right, #f1f508, #f06e05);
+    color: rgb(6, 116, 243);
+    padding: 50px 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.5em;
+    color: black;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+header p {
+    font-size: 1.2em;
+    opacity: 0.9;
+    color: #333;
+}
+
+/* Key Features Section */
+#features, #how-it-works {
+    background: url("img3.png")
+    padding: 50px 20px;
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: #2E7D32;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+ul, ol {
+    list-style: none;
+    padding: 0;
+}
+
+ul li, ol li {
+    background: #f9f9f9;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+ul li:hover, ol li:hover {
+    transform: scale(1.05);
+    background: #e8f5e9;
+}
+
+/* CTA Button */
+#get-started {
+    background: linear-gradient(to right, #ff9800, #f57c00);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    margin: 30px auto;
+    display: block;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#get-started:hover {
+    background: linear-gradient(to right, #f57c00, #e65100);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2em;
+    }
+    header p {
+        font-size: 1em;
+    }
+    #features, #how-it-works {
+        width: 90%;
+    }
+    ul li, ol li {
+        font-size: 1em;
+    }
+    #get-started {
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+}

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Schedulyzer</title>
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="schedulyzerstyle.css">
+</head>
+
+<body>
+    <h1>Schedulyzer</h1>
+
+    <!-- Selection for Student or Professional -->
+    <div class="container">
+        <h2>Select Your Category</h2>
+        <button onclick="showForm('student')">Student</button>
+        <button onclick="showForm('professional')">Professional</button>
+    </div>
+
+    <!-- Student Registration -->
+    <div id="studentForm" class="container" style="display: none;">
+        <h2>Student Registration</h2>
+        <form action="add_course_unit.php" method="POST" id="studentRegistrationForm">
+            <label>Title:</label>
+            <select id="title" name="title" required>
+                <option value="Student">Student</option>
+                <option value="Graduate">Graduate</option>
+                <option value="Postgraduate">Postgraduate</option>
+            </select>
+
+            <label>University Course Type:</label>
+            <input type="text" name="courseType" id="courseType" placeholder="e.g., Computer Science" required>
+
+            <label>Start Year:</label>
+            <input type="number" name="startYear" id="startYear" placeholder="e.g., 2023" required>
+
+            <label>End Year:</label>
+            <input type="number" name="endYear" id="endYear" placeholder="e.g., 2027" required>
+
+            <h3>Units:</h3>
+            <div id="unitsContainer">
+                <div class="unit-container">
+                    <input type="text" name="unitName[]" placeholder="Unit Name" class="unitName" required>
+                    <input type="number" name="unitTime[]" placeholder="Time to Complete (in months)" class="unitTime" required>
+                </div>
+            </div>
+            <button type="button" onclick="addUnit()">Add Another Unit</button>
+
+            <h3>Additional Activities:</h3>
+            <div>
+                <h2>Add New Activity</h2>
+                <form id="studentActivityForm">
+                    <label for="studentActivityName">Activity Name:</label>
+                    <input type="text" id="studentActivityName" required>
+
+                    <label for="studentCategory">Category:</label>
+                    <select id="studentCategory" required>
+                        <option value="sports">Sports</option>
+                        <option value="studies">Studies</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="studentTime">Daily Time (hours):</label>
+                    <input type="number" id="studentTime" min="0.5" max="24" step="0.5" required>
+
+                    <label for="studentFrequency">Frequency:</label>
+                    <select id="studentFrequency" required>
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+
+                    <button type="submit">Add Activity</button>
+                </form>
+            </div>
+
+            <!-- Corrected Form Submission & Redirection -->
+            <button type="submit">Next</button>
+        </form>
+    </div>
+
+    <!-- Professional Registration -->
+    <div id="professionalForm" class="container" style="display: none;">
+        <h2>Professional Registration</h2>
+        <form action="add_task.php" method="POST" id="professionalRegistrationForm">
+            <label>Full Name:</label>
+            <input type="text" name="fullName" id="fullName" required>
+
+            <label>Job Title:</label>
+            <input type="text" name="jobTitle" id="jobTitle" required>
+
+            <label>Company:</label>
+            <input type="text" name="company" id="company" required>
+
+            <h3>Work Activities:</h3>
+            <div>
+                <h2>Add New Work Activity</h2>
+                <form id="professionalActivityForm">
+                    <label for="professionalActivityName">Activity Name:</label>
+                    <input type="text" name="professionalActivityName" id="professionalActivityName" required>
+
+                    <label for="professionalCategory">Category:</label>
+                    <select name="professionalCategory" id="professionalCategory" required>
+                        <option value="meetings">Meetings</option>
+                        <option value="working">Working</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="professionalTime">Daily Time (hours):</label>
+                    <input type="number" name="professionalTime" id="professionalTime" min="0.5" max="24" step="0.5" required>
+
+                    <label for="professionalFrequency">Frequency:</label>
+                    <select name="professionalFrequency" id="professionalFrequency" required>
+                        <option value="daily">Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                    </select>
+
+                    <button type="submit">Add Activity</button>
+                </form>
+            </div>
+
+            <!-- Corrected Form Submission & Redirection -->
+            <button type="submit">Next</button>
+        </form>
+    </div>
+
+    <footer>Planned by Algorithm Allies @2025</footer>
+
+    <script src="schedulyze.js"></script>
+</body>
+</html>

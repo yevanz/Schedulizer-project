@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Schedulizer</title>
+    <link rel="stylesheet" href="page2.css">
+</head>
+<body>
+
+    <div class="login-container">
+        <h1>Welcome to Schedulizer!</h1>
+        <h2>Log in to manage your time effectively</h2>
+
+        <p id="error-message" style="color: red; display: none;"></p>
+
+        <label for="loginIdentifier">Email Address:</label>
+        <input type="email" id="loginIdentifier" placeholder="Enter your email" required>
+
+        <label for="loginPassword">Password:</label>
+        <input type="password" id="loginPassword" placeholder="Enter your password" required>
+
+        <button onclick="login()">Log In</button>
+
+        <a href="#" class="link" onclick="resetPassword()">Forgot Password?</a>
+        <p class="optional-text">Your schedule is waiting—log in and take control of your time!</p>
+        <p class="optional-text">Don't have an account?
+            <a href="sign_up.html" class="link">Sign Up</a>
+        </p>
+
+        <!-- Resend Verification Button -->
+        <button id="resend-verification" style="display: none;" onclick="resendVerification()">Resend Verification Email</button>
+
+        <!-- New "Continue" Button -->
+        <button id="continue-to-dashboard" style="display: none;" onclick="location.href='http://localhost/schedulizer/schedulyzer.html'">Continue</button>
+
+    </div>
+
+    <script src="page2.js"></script>
+</body>
+</html>
+

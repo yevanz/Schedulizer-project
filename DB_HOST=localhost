@@ -1,0 +1,4 @@
+DB_HOST=localhost
+DB_USER=yevanz
+DB_PASS=evansizm48
+DB_NAME=schedulizer
